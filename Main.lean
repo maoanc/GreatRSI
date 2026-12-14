@@ -3,6 +3,7 @@ import GreatRSI.ScriptBuilder
 import GreatRSI.Winternitz
 import GreatRSI.Bytes
 
+
 def helpMessage : String :=
   "Usage: wots <command> [args]\n\nCommands:\n  seckeygen <outfile> - Draws a Winternitz secret key uniformly at random, writes secret key to file.\n  scriptgen <infile> <outfile> - Creates a Winternitz public key from the secret key in the input file, and writes the corresopnding Bitcoin Script (GRS) to the output file.\n  scriptparse <infile> - Outputs the parsed script in the infile.\n  witnessgen <infile> <sighash> <outfile> - Reads the seckey from the input file, computes the Winternitz signature of the sighash, creates the witness and writes it to the output file.\n  verify <scriptfile> <sighash> <witnessfile> - Executes the script with the given witness and sighash."
 
