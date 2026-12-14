@@ -10,3 +10,4 @@ lean_lib «GreatRSI» where
 @[default_target]
 lean_exe "wots" where
   root := `Main
+
