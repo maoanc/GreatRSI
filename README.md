@@ -100,3 +100,4 @@ wots scriptparse ./script | grep -o SHA256 | wc -l
 ```
 1005
 ```
+
